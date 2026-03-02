@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hand Gesture Structures</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <video id="video-bg" playsinline muted></video>
+  <canvas id="three-canvas"></canvas>
+  <canvas id="hand-canvas"></canvas>
+
+  <div id="ui">
+    <div id="status">● STANDBY</div>
+    <div id="gesture-label">
+      <div id="g-sub">gesture detected</div>
+      <div id="g-name">—</div>
+    </div>
+    <div id="guide">
+      <div class="gi"><div class="dot" style="background:#ff6b9d"></div>✋ OPEN → GALAXY</div>
+      <div class="gi"><div class="dot" style="background:#ffd93d"></div>✊ FIST → TESSERACT</div>
+      <div class="gi"><div class="dot" style="background:#6bcb77"></div>✌ PEACE → DNA</div>
+      <div class="gi"><div class="dot" style="background:#4d96ff"></div>☝ POINT → VORTEX</div>
+      <div class="gi"><div class="dot" style="background:#c77dff"></div>🤟 ROCK → MANDALA</div>
+    </div>
+  </div>
+
+  <div id="start-screen">
+    <h1>Hand → Structure</h1>
+    <p>Your hand controls the structure.<br>Move it around to rotate it.<br>Change gestures to morph.</p>
+    <button id="start-btn">Enable Camera</button>
+  </div>
+
+  <!-- External Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+
+  <!-- Our Code -->
+  <script src="main.js"></script>
+
+</body>
+</html>
